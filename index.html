@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="common/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="common/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/waypoints/4.0.1/jquery.waypoints.min.js" integrity="sha512-CEiA+78TpP9KAIPzqBvxUv8hy41jyI3f2uHi7DGp/Y/Ka973qgSdybNegWFciqh6GrN2UePx2KkflnQUbUhNIA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <link rel="stylesheet" href="css/index.css">
+    <title>Multi Website</title>
+</head>
+<body>
+     <!-- start navbar coding -->
+     <nav class="navbar navbar-expand-md navbar-light fixed-top bg-light">
+        <div class="container">
+            <img src="images/Godwin.png" alt="">
+            <a href="#" class="navbar-brand">Godwin <span>Digilines</span> </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#myNavbar"><span class="navbar-toggler-icon"></span></button>
+            <div class="collapse navbar-collapse" id="myNavbar">
+                <ul class="navbar-nav w-100 justify-content-end">
+                <li class="nav-item"><a href="#" class="nav-link active">Home</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Portfolio</a></li>
+                <li class="nav-item"><a href="#" class="nav-link">Team</a></li>
+                <li class="nav-item dropdown">
+                    <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="collapse" data-bs-target="#myDropdown">Dropdown</a>
+                    <ul class="dropdown-menu" id="myDropdown">
+                        <li><a href="#" class="dropdown-item">Dropdown-1</a></li>
+                        <li><a href="#" class="dropdown-item">Dropdown-2</a></li>
+                        <li><a href="#" class="dropdown-item">Dropdown-3</a></li>
+                        <li><a href="#" class="dropdown-item">Dropdown-4</a></li>
+                        <li><a href="#" class="dropdown-item">Dropdown-5</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item"><a href="#" class="nav-link">Contact</a></li>
+                <li class="nav-item"><button class="btn">Get Started</button></li>
+            </ul>
+            </div>
+        </div>
+     </nav>
+     <!-- end navbar coding -->
+     <!-- start slider section coding -->
+      <section class="slider-section">
+        <div class="carousel slide" data-bs-ride="carousel" id="myCarousel">
+            <ol class="carousel-indicators">
+                <li data-bs-slide-to="0" data-bs-target="#myCarousel" class="active"></li>
+                <li data-bs-slide-to="1" data-bs-target="#myCarousel"></li>
+                <li data-bs-slide-to="2" data-bs-target="#myCarousel"></li>
+            </ol>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <img src="images/slide/slide-1.jpg" class="w-100" alt="">
+                  <div class="carousel-caption">
+                    <h1 class="animate__animated animate__fadeInDown">Welcome Our Website</h1>
+                    <p class="animate__animated animate__fadeInUp">
+                    We apply Our skills to deliver innovative solutions.
+                    With a strong foundation in both <br>technical and design
+                    disciplines, to create seamless, user-friendly<br> experiences
+                    across multiple platforms, blending functionality with aesthetic appeal.</p>
+                    <button class="btn animate__animated animate__fadeInLeft">Read more..</button>
+                </div>  
+                </div>
+                <div class="carousel-item">
+                  <img src="images/slide/slide-2.jpg" class="w-100" alt="">
+                    <div class="carousel-caption">
+                    <h1 class="animate__animated animate__fadeInDown">Civil Architecture</h1>
+                    <p class="animate__animated animate__fadeInUp">We provide comprehensive civil engineering solutions designed to meet the evolving <br>needs of infrastructure and development projects. Our team of licensed engineers<br> and technical experts brings decades of experience to every stage of the project<br> lifecycle — from planning and design to construction and project management.</p>
+                    <button class="btn animate__animated animate__fadeInLeft">Read more..</button>
+                </div>    
+                </div>
+                <div class="carousel-item">
+                  <img src="images/slide/slide-3.jpg" class="w-100" alt="">
+                    <div class="carousel-caption">
+                    <h1 class="animate__animated animate__fadeInDown">Web App Development</h1>
+                    <p class="animate__animated animate__fadeInUp">We Build Powerfull user-centric web applications that deliver seamless digital experiences<br> and drive business growth. Using modern frameworks and industry best practices,<br> our developers create scalable, secure, and responsive web apps tailored to your exact requirements. </p>
+                    <button class="btn animate__animated animate__fadeInLeft">Read more..</button>
+                </div>    
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-slide="prev" data-bs-target="#myCarousel">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-slide="next" data-bs-target="#myCarousel">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+      </section>
+     <!-- end slider section coding -->
+      <!-- start about section coding -->
+       <section class="about-section mt-5 mb-5">
+        <div class="container">
+            <h5>About</h5>
+            <h1>About Us</h1>
+           <div class="row mt-5 mb-5">
+             <div class="col-md-6">
+                <p> We passionate Civil Architecture and Fullstack Web Developer, skilled in modern web technologies like frontend HTML,CSS, JavaScript and backend using Like Node JS, Mongo DB server site database creating visually appealing and responsive websites. Our focus is on enhancing user experience, and we work with libraries like React JS,bootstrap and TailwinCSS. we always eager to learn new tools and frameworks and enjoy contributing valuable knowledge to the web development community.</p>
+                <p><i class="fa-solid fa-check-double"></i>&nbsp; 2D/3D Modeling & Visualization (AutoCAD, Revit, 3DSMAX)</p>
+                <p><i class="fa-solid fa-check-double"></i>&nbsp; Front-End Development (HTML, CSS, JavaScript, React, Angular, Vue.js)</p>
+                <p><i class="fa-solid fa-check-double"></i>&nbsp; Back-End Development (Node.js, Django, Laravel, Ruby on Rails, .NET)</p>
+                <p><i class="fa-solid fa-check-double"></i>&nbsp; Database Management (MySQL, PostgreSQL, MongoDB, Firebase)</p>
+            </div>
+            <div class="col-md-6">
+                <p>
+                    We'r multidisciplinary professional with a unique blend of expertise in Civil Architecture and Web Application Development. Our work bridges the gap between physical structure design and digital solution engineering, offering creative, sustainable, and user-centric solutions in both domains.<br> With a strong foundation in architectural planning and construction management, and a parallel passion for building responsive, modern web applications, We bring a systems-thinking approach to every project. Whether designing buildings or digital interfaces, We'r committed to functionality, innovation, and visual clarity.<br>We turn complex ideas into streamlined web applications, providing intuitive user experiences and solid performance across all platforms.
+                    me know if you want these skills customized for a portfolio, team bio, or to emphasize certain technologies, tools, or industries.
+
+
+                </p>
+                <button class="btn mt-3">Learn More..</button>
+            </div>
+           </div>
+           <div class="row mt-5">
+            <div class="col-md-3 mb-3 p-4">
+                <h2><i class="fa-solid fa-face-smile"></i>232</h2>
+                <p><strong>Happy Clients</strong> <br>Everywhere, Anywhere</p>
+                <a href="#">Find more <i class="fa-solid fa-angles-right"></i></a>
+            </div>
+            <div class="col-md-3 mb-3 p-4">
+                <h2><i class="fa-solid fa-book"></i></i>521</h2>
+                <p><strong>Projects</strong> <br>Accuracy & knowledgement</p>
+                <a href="#">Find more <i class="fa-solid fa-angles-right"></i></a>
+            </div>
+            <div class="col-md-3 mb-3 p-4">
+                <h2><i class="fa-solid fa-headphones"></i>24</h2>
+                <p><strong>Hours Of Support</strong> <br>Everywhere, Anywhere</p>
+                <a href="#">Find more <i class="fa-solid fa-angles-right"></i></a>
+            </div>
+            <div class="col-md-3 mb-3 p-4">
+                <h2><i class="fa-solid fa-people-roof"></i>16</h2>
+                <p><strong>Hard Workness</strong> <br>we,r believes Our Workhard</p>
+                <a href="#">Find more <i class="fa-solid fa-angles-right"></i></a>
+            </div>
+           </div>
+        </div>
+       </section>
+       <!-- end about section coding -->
+       <!-- start feature section coding -->
+        <section class="feature-section mt-5">
+            <div class="container mt-5">
+                <div class="row">
+                    <div class="col-md-6 feature-bg animate__animated animate__zoomIn">
+                        <div class="play-btn d-flex justify-content-center align-items-center">
+                            <div class="play"><a href="#"><i class="fa fa-play"></i></a></div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mt-5 p-4 animate__animated animate__fadeInUp">
+                        <h1>Lead in the design, development and <strong>implementation</strong></h1>
+                        <p>From idea to launch, we ensure every line of code meets the highest standards of functionality, performance, and user engagement.</p>
+                        <div class="accordion">
+                            <div class="accordion-item mb-3">
+                                <h2 class="accordion-header accordion-button" data-bs-toggle="collapse" data-bs-target="#collapseOne"><span>01</span>&nbsp;&nbsp; Full architectural planning, structural layouts, and BIM coordination</h2>
+                                <div class="collapse accordion-collapse" id="collapseOne">
+                                    <div class="accordion-body">
+                                    <p>Whether You,r Developing a residential community, commercial facility, or public infrastructure, we deliver durable, cost-effective, and sustainable solutions tailored to your vision</p>
+                                </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item mb-3">
+                                <h2 class="accordion-header accordion-button" data-bs-toggle="collapse" data-bs-target="#collapseTwo"><span>02</span>&nbsp;&nbsp;UI/UX Design and Prototyping Custom Web App Development</h2>
+                                <div class="collapse accordion-collapse" id="collapseTwo">
+                                    <div class="accordion-body">
+                                    <p> We Build Powerful, user-centric web applications that deliver seamless digital experiences and drive business growth. Using modern frameworks and industry best practices, our developers create scalable, secure, and responsive web apps tailored to your exact requirements.</p>
+                                </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item mb-3">
+                                <h2 class="accordion-header accordion-button" data-bs-toggle="collapse" data-bs-target="#collapseThree"><span>03</span>&nbsp;&nbsp; Software development services that help businesses innovate scale</h2>
+                                <div class="collapse accordion-collapse" id="collapseThree">
+                                    <div class="accordion-body">
+                                    <p>eveloping a residential community, commercial facility, or public infrastructure, we deliver durable, cost-effective, and sustainable solutions tailored to your vision</p>
+                                </div>
+                                </div>
+                            </div>
+                            <div class="accordion-item mb-3">
+                                <h2 class="accordion-header accordion-button" data-bs-toggle="collapse" data-bs-target="#collapseFour"><span>04</span>&nbsp;&nbsp; Providing user experiences and solid performance all platforms</h2>
+                                <div class="collapse accordion-collapse" id="collapseFour">
+                                    <div class="accordion-body">
+                                    <p>A custom built web application that helps architects generate quick site analysis reports and plan layouts using geospatial data APIs and drag-and-drop UI components.</p>
+                                </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- end feature section coding -->
+        <!-- start service section coding -->
+         <section class="service-section mt-5 mb-5">
+           <div class="container">
+            <h5>Services</h5>
+            <h1>Our Services</h1>
+            <div class="row">
+                <div class="col-md-4 service-box mt-5 text-center d-flex justify-content-center align-items-center flex-column">
+                    <br><br><div class="icon-box"><div class="icon"><i class="fa-solid fa-gears"></i></div></div>
+                    <br><h2>settings</h2>
+                    <p>adjust your settlement</p><br><br>
+                </div>
+                <div class="col-md-4 service-box mt-5 text-center d-flex justify-content-center align-items-center flex-column">
+                    <br><br><div class="icon-box"><div class="icon"><i class="fa-solid fa-gears"></i></div></div>
+                    <br><h2>settings</h2>
+                    <p>adjust your settlement</p><br><br>
+                </div>
+                <div class="col-md-4 service-box mt-5 text-center d-flex justify-content-center align-items-center flex-column">
+                    <br><br><div class="icon-box"><div class="icon"><i class="fa-solid fa-gears"></i></div></div>
+                    <br><h2>settings</h2>
+                    <p>adjust your settlement</p><br><br>
+                </div>
+                <div class="col-md-4 service-box mt-5 text-center d-flex justify-content-center align-items-center flex-column">
+                    <br><br><div class="icon-box"><div class="icon"><i class="fa-solid fa-gears"></i></div></div>
+                    <br><h2>settings</h2>
+                    <p>adjust your settlement</p><br><br>
+                </div>
+                <div class="col-md-4 service-box mt-5 text-center d-flex justify-content-center align-items-center flex-column">
+                    <br><br><div class="icon-box"><div class="icon"><i class="fa-solid fa-gears"></i></div></div>
+                    <br><h2>settings</h2>
+                    <p>adjust your settlement</p><br><br>
+                </div>
+                <div class="col-md-4 service-box mt-5 text-center d-flex justify-content-center align-items-center flex-column">
+                    <br><br><div class="icon-box"><div class="icon"><i class="fa-solid fa-gears"></i></div></div>
+                    <br><h2>settings</h2>
+                    <p>adjust your settlement</p><br><br>
+                </div>
+            </div>
+           </div>
+         </section>
+        <!-- end service section coding -->
+        <!-- start testimonial section coding -->
+          <section class="testimonial-section mt-5 mb-5"><br><br>
+            <div class="container">
+                <h6>Testimonials</h6><br>
+                <h1>Testimonials</h1>
+                <div class="carousel slide" data-bs-ride="carousel" id="testiCarousel">
+                    <ol class="carousel-indicators">
+                        <li data-bs-slide-to="0" data-bs-target="#testiCarousel" class="active"></li>
+                        <li data-bs-slide-to="1" data-bs-target="#testiCarousel"></li>
+                        <li data-bs-slide-to="2" data-bs-target="#testiCarousel"></li>
+                        <li data-bs-slide-to="3" data-bs-target="#testiCarousel"></li>
+                        <li data-bs-slide-to="4" data-bs-target="#testiCarousel"></li>
+                        <li data-bs-slide-to="5" data-bs-target="#testiCarousel"></li>
+                    </ol>
+                    <div class="carousel-inner">
+                        <div class="carousel-item mb-5 active">
+                            <div class="row">
+                                <div class="col-md-6 mt-5 p-4 portfolio-box">
+                                    <div class="media d-flex">
+                                        <div class="media-left">
+                                            <img src="images/testimonials/testimonials-2.jpg" class="w-100 img-thumbnail" alt="">
+                                        </div>
+                                        <div class="media-body">
+                                            <h2>Uma Adhikari</h2>
+                                            <small>Chief Executive Officer</small><br>
+                                            <p><i class="fa fa-quote-left"></i>Civil Architecture and Web Application Development. Our work bridges the gap between physical structure design and digital solution engineering, offering creative, sustainable, and user-centric solutions in both domains.<i class="fa fa-quote-right"></i></p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-5 p-4 portfolio-box">
+                                    <div class="media d-flex">
+                                        <div class="media-left">
+                                            <img src="images/testimonials/testimonials-2.jpg" class="w-100 img-thumbnail" alt="">
+                                        </div>
+                                        <div class="media-body">
+                                            <h2>Uma Adhikari</h2>
+                                            <small>Chief Executive Officer</small><br>
+                                            <p><i class="fa fa-quote-left"></i>Civil Architecture and Web Application Development. Our work bridges the gap between physical structure design and digital solution engineering, offering creative, sustainable, and user-centric solutions in both domains.<i class="fa fa-quote-right"></i></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item mb-5">
+                            <div class="row">
+                                <div class="col-md-6 mt-5 p-4 portfolio-box">
+                                    <div class="media d-flex">
+                                        <div class="media-left">
+                                            <img src="images/testimonials/testimonials-2.jpg" class="w-100 img-thumbnail" alt="">
+                                        </div>
+                                        <div class="media-body">
+                                            <h2>Uma Adhikari</h2>
+                                            <small>Chief Executive Officer</small><br>
+                                            <p><i class="fa fa-quote-left"></i>Civil Architecture and Web Application Development. Our work bridges the gap between physical structure design and digital solution engineering, offering creative, sustainable, and user-centric solutions in both domains.<i class="fa fa-quote-right"></i></p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-5 p-4 portfolio-box">
+                                    <div class="media d-flex">
+                                        <div class="media-left">
+                                            <img src="images/testimonials/testimonials-2.jpg" class="w-100 img-thumbnail" alt="">
+                                        </div>
+                                        <div class="media-body">
+                                            <h2>Uma Adhikari</h2>
+                                            <small>Chief Executive Officer</small><br>
+                                            <p><i class="fa fa-quote-left"></i>Civil Architecture and Web Application Development. Our work bridges the gap between physical structure design and digital solution engineering, offering creative, sustainable, and user-centric solutions in both domains.<i class="fa fa-quote-right"></i></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item mb-5">
+                            <div class="row">
+                                <div class="col-md-6 mt-5 p-4 portfolio-box">
+                                    <div class="media d-flex">
+                                        <div class="media-left">
+                                            <img src="images/testimonials/testimonials-2.jpg" class="w-100 img-thumbnail" alt="">
+                                        </div>
+                                        <div class="media-body">
+                                            <h2>Uma Adhikari</h2>
+                                            <small>Chief Executive Officer</small><br>
+                                            <p><i class="fa fa-quote-left"></i>Civil Architecture and Web Application Development. Our work bridges the gap between physical structure design and digital solution engineering, offering creative, sustainable, and user-centric solutions in both domains.<i class="fa fa-quote-right"></i></p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-5 p-4 portfolio-box">
+                                    <div class="media d-flex">
+                                        <div class="media-left">
+                                            <img src="images/testimonials/testimonials-2.jpg" class="w-100 img-thumbnail" alt="">
+                                        </div>
+                                        <div class="media-body">
+                                            <h2>Uma Adhikari</h2>
+                                            <small>Chief Executive Officer</small><br>
+                                            <p><i class="fa fa-quote-left"></i>Civil Architecture and Web Application Development. Our work bridges the gap between physical structure design and digital solution engineering, offering creative, sustainable, and user-centric solutions in both domains.<i class="fa fa-quote-right"></i></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item mb-5">
+                            <div class="row">
+                                <div class="col-md-6 mt-5 p-4 portfolio-box">
+                                    <div class="media d-flex">
+                                        <div class="media-left">
+                                            <img src="images/testimonials/testimonials-2.jpg" class="w-100 img-thumbnail" alt="">
+                                        </div>
+                                        <div class="media-body">
+                                            <h2>Uma Adhikari</h2>
+                                            <small>Chief Executive Officer</small><br>
+                                            <p><i class="fa fa-quote-left"></i>Civil Architecture and Web Application Development. Our work bridges the gap between physical structure design and digital solution engineering, offering creative, sustainable, and user-centric solutions in both domains.<i class="fa fa-quote-right"></i></p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-5 p-4 portfolio-box">
+                                    <div class="media d-flex">
+                                        <div class="media-left">
+                                            <img src="images/testimonials/testimonials-2.jpg" class="w-100 img-thumbnail" alt="">
+                                        </div>
+                                        <div class="media-body">
+                                            <h2>Uma Adhikari</h2>
+                                            <small>Chief Executive Officer</small><br>
+                                            <p><i class="fa fa-quote-left"></i>Civil Architecture and Web Application Development. Our work bridges the gap between physical structure design and digital solution engineering, offering creative, sustainable, and user-centric solutions in both domains.<i class="fa fa-quote-right"></i></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item mb-5">
+                            <div class="row">
+                                <div class="col-md-6 mt-5 p-4 portfolio-box">
+                                    <div class="media d-flex">
+                                        <div class="media-left">
+                                            <img src="images/testimonials/testimonials-2.jpg" class="w-100 img-thumbnail" alt="">
+                                        </div>
+                                        <div class="media-body">
+                                            <h2>Uma Adhikari</h2>
+                                            <small>Chief Executive Officer</small><br>
+                                            <p><i class="fa fa-quote-left"></i>Civil Architecture and Web Application Development. Our work bridges the gap between physical structure design and digital solution engineering, offering creative, sustainable, and user-centric solutions in both domains.<i class="fa fa-quote-right"></i></p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-5 p-4 portfolio-box">
+                                    <div class="media d-flex">
+                                        <div class="media-left">
+                                            <img src="images/testimonials/testimonials-2.jpg" class="w-100 img-thumbnail" alt="">
+                                        </div>
+                                        <div class="media-body">
+                                            <h2>Uma Adhikari</h2>
+                                            <small>Chief Executive Officer</small><br>
+                                            <p><i class="fa fa-quote-left"></i>Civil Architecture and Web Application Development. Our work bridges the gap between physical structure design and digital solution engineering, offering creative, sustainable, and user-centric solutions in both domains.<i class="fa fa-quote-right"></i></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item mb-5">
+                            <div class="row">
+                                <div class="col-md-6 mt-5 p-4 portfolio-box">
+                                    <div class="media d-flex">
+                                        <div class="media-left">
+                                            <img src="images/testimonials/testimonials-2.jpg" class="w-100 img-thumbnail" alt="">
+                                        </div>
+                                        <div class="media-body">
+                                            <h2>Uma Adhikari</h2>
+                                            <small>Chief Executive Officer</small><br>
+                                            <p><i class="fa fa-quote-left"></i>Civil Architecture and Web Application Development. Our work bridges the gap between physical structure design and digital solution engineering, offering creative, sustainable, and user-centric solutions in both domains.<i class="fa fa-quote-right"></i></p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mt-5 p-4 portfolio-box">
+                                    <div class="media d-flex">
+                                        <div class="media-left">
+                                            <img src="images/testimonials/testimonials-2.jpg" class="w-100 img-thumbnail" alt="">
+                                        </div>
+                                        <div class="media-body">
+                                            <h2>Uma Adhikari</h2>
+                                            <small>Chief Executive Officer</small><br>
+                                            <p><i class="fa fa-quote-left"></i>Civil Architecture and Web Application Development. Our work bridges the gap between physical structure design and digital solution engineering, offering creative, sustainable, and user-centric solutions in both domains.<i class="fa fa-quote-right"></i></p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div><br><br>
+          </section>
+        <!-- end testimonial section coding -->
+        <!-- start call section coding -->
+           <section class="call-action p-4 mt-5 mb-5 text-white text-center"><br>
+            <h1>Call To Action</h1>
+            <p>me know if you want these skills customized for a portfolio, team bio, or to emphasize certain technologies, <br>tools, or industries.</p>
+            <button>Call To Action</button><br><br>
+           </section>
+        <!-- end call section coding -->
+        <!-- start portfolio section -->
+            <section class="portfolio-section mt-5 mb-5">
+                <div class="container">
+                    <h6>Portfolio</h6><br>
+                <h1>Our Portfolio</h1>
+                <ul class="nav justify-content-center mt-5">
+                    <li><a href="#" class="nav-link" style="color: #ED502E;">All</a></li>
+                    <li><a href="#" class="nav-link">App</a></li>
+                    <li><a href="#" class="nav-link">Card</a></li>
+                    <li><a href="#" class="nav-link">Web</a></li>
+                </ul>
+                <div class="row mt-5">
+                    <div class="col-md-4 position-relative portfolio-box mb-3" style="background-image: url(images/portfolio/portfolio-1.jpg);">
+                        <div class="row position-absolute w-100 bottom-0 mb-4">
+                            <div class="col-md-12 d-flex justify-content-between">
+                                <div><h4>App 1</h4><h6>App</h6></div>
+                                <div><i class="fa fa-plus mt-4"></i><i class="fa fa-gear"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 position-relative portfolio-box mb-3" style="background-image: url(images/portfolio/portfolio-2.jpg);">
+                        <div class="row position-absolute w-100 bottom-0 mb-4">
+                            <div class="col-md-12 d-flex justify-content-between">
+                                <div><h4>App 1</h4><h6>App</h6></div>
+                                <div><i class="fa fa-plus mt-4"></i><i class="fa fa-gear"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 position-relative portfolio-box mb-3" style="background-image: url(images/portfolio/portfolio-3.jpg);">
+                        <div class="row position-absolute w-100 bottom-0 mb-4">
+                            <div class="col-md-12 d-flex justify-content-between">
+                                <div><h4>App 1</h4><h6>App</h6></div>
+                                <div><i class="fa fa-plus mt-4"></i><i class="fa fa-gear"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 position-relative portfolio-box mb-3" style="background-image: url(images/portfolio/portfolio-4.jpg);">
+                        <div class="row position-absolute w-100 bottom-0 mb-4">
+                            <div class="col-md-12 d-flex justify-content-between">
+                                <div><h4>App 1</h4><h6>App</h6></div>
+                                <div><i class="fa fa-plus mt-4"></i><i class="fa fa-gear"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 position-relative portfolio-box mb-3" style="background-image: url(images/portfolio/portfolio-5.jpg);">
+                        <div class="row position-absolute w-100 bottom-0 mb-4">
+                            <div class="col-md-12 d-flex justify-content-between">
+                                <div><h4>App 1</h4><h6>App</h6></div>
+                                <div><i class="fa fa-plus mt-4"></i><i class="fa fa-gear"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 position-relative portfolio-box mb-3" style="background-image: url(images/portfolio/portfolio-6.jpg);">
+                        <div class="row position-absolute w-100 bottom-0 mb-4">
+                            <div class="col-md-12 d-flex justify-content-between">
+                                <div><h4>App 1</h4><h6>App</h6></div>
+                                <div><i class="fa fa-plus mt-4"></i><i class="fa fa-gear"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 position-relative portfolio-box mb-3" style="background-image: url(images/portfolio/portfolio-7.jpg);">
+                        <div class="row position-absolute w-100 bottom-0 mb-4">
+                            <div class="col-md-12 d-flex justify-content-between">
+                                <div><h4>App 1</h4><h6>App</h6></div>
+                                <div><i class="fa fa-plus mt-4"></i><i class="fa fa-gear"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 position-relative portfolio-box mb-3" style="background-image: url(images/portfolio/portfolio-8.jpg);">
+                        <div class="row position-absolute w-100 bottom-0 mb-4">
+                            <div class="col-md-12 d-flex justify-content-between">
+                                <div><h4>App 1</h4><h6>App</h6></div>
+                                <div><i class="fa fa-plus mt-4"></i><i class="fa fa-gear"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 position-relative portfolio-box mb-3" style="background-image: url(images/portfolio/portfolio-9.jpg);">
+                        <div class="row position-absolute w-100 bottom-0 mb-4">
+                            <div class="col-md-12 d-flex justify-content-between">
+                                <div><h4>App 1</h4><h6>App</h6></div>
+                                <div><i class="fa fa-plus mt-4"></i><i class="fa fa-gear"></i></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+            </section>
+        <!-- end portfolio section -->
+        <!-- start team section coding -->
+            <section class="team-section mb-5 mt-5"><br>
+                <div class="container">
+                    <h6>Team</h6><br>
+                    <h1>Our Team</h1>
+                    <div class="row mt-5">
+                        <div class="col-md-4 mb-3 team-box" style="background-image: url(images/team/team-1.jpg);">
+                            <div class="team-left-box"><i class="fa-brands fa-instagram"><a href="#"></a></i><i class="fa-brands fa-facebook-f"><a href="#"></a></i><i class="fa-brands fa-twitter"><a href="#"></a></i><i class="fa-brands fa-whatsapp"><a href="#"></a></i><i class="fa-brands fa-linkedin-in"><a href="#"></a></i><i class="fa-brands fa-telegram"><a href="#"></a></i></div>
+                            <div class="team-right-box">
+                                <h3>Hemant Adhikari</h3>
+                                <small>Chief Executive Officer</small><br>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3 team-box" style="background-image: url(images/team/team-2.jpg);">
+                            <div class="team-left-box"><i class="fa-brands fa-instagram"><a href="#"></a></i><i class="fa-brands fa-facebook-f"><a href="#"></a></i><i class="fa-brands fa-twitter"><a href="#"></a></i><i class="fa-brands fa-whatsapp"><a href="#"></a></i><i class="fa-brands fa-linkedin-in"><a href="#"></a></i><i class="fa-brands fa-telegram"><a href="#"></a></i></div>
+                            <div class="team-right-box">
+                                <h3>Hemant Adhikari</h3>
+                                <small>Chief Executive Officer</small><br>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3 team-box" style="background-image: url(images/team/team-3.jpg);">
+                            <div class="team-left-box"><i class="fa-brands fa-instagram"><a href="#"></a></i><i class="fa-brands fa-facebook-f"><a href="#"></a></i><i class="fa-brands fa-twitter"><a href="#"></a></i><i class="fa-brands fa-whatsapp"><a href="#"></a></i><i class="fa-brands fa-linkedin-in"><a href="#"></a></i><i class="fa-brands fa-telegram"><a href="#"></a></i></div>
+                            <div class="team-right-box">
+                                <h3>Hemant Adhikari</h3>
+                                <small>Chief Executive Officer</small><br>
+                            </div>
+                        </div>
+                        <div class="col-md-4 mb-3 team-box" style="background-image: url(images/team/team-4.jpg);">
+                            <div class="team-left-box"><i class="fa-brands fa-instagram"><a href="#"></a></i><i class="fa-brands fa-facebook-f"><a href="#"></a></i><i class="fa-brands fa-twitter"><a href="#"></a></i><i class="fa-brands fa-whatsapp"><a href="#"></a></i><i class="fa-brands fa-linkedin-in"><a href="#"></a></i><i class="fa-brands fa-telegram"><a href="#"></a></i></div>
+                            <div class="team-right-box">
+                                <h3>Hemant Adhikari</h3>
+                                <small>Chief Executive Officer</small><br>
+                            </div>
+                        </div>
+                    </div>
+                </div><br><br>
+            </section>
+        <!-- end team section coding -->
+        <!-- start pricing section coding -->
+         <section class="pricing-section mb-5 mt-5"><br>
+            <div class="container">
+                <h6>Pricing</h6><br>
+                <h1>Our Competing Prices</h1>
+                <div class="row mt-5">
+                    <div class="col-md-4 mb-3 pricing-box mt-5 p-4"><br>
+                        <p class="text-center">Free</p>
+                        <h2 class="text-center">$ 0</h2>
+                        <h3 class="text-center">Per Month</h3><br>
+                        <ul class="text-center">
+                            <li><i class="fa fa-check">&nbsp;&nbsp;</i>now defaul premium</li>
+                            <li><i class="fa fa-check">&nbsp;&nbsp;</i>now defaul premium</li>
+                            <li><i class="fa fa-check">&nbsp;&nbsp;</i>now defaul premium</li>
+                            <li><i class="fa fa-check">&nbsp;&nbsp;</i><del>now defaul premium</del></li>
+                            <li><i class="fa fa-check">&nbsp;&nbsp;</i><del>now defaul premium</del></li>
+                        </ul><br>
+                        <button class="btn">Get Started</button><br>
+                    </div>
+                    <div class="col-md-4 mb-3 pricing-box p-4" style="border: 3px solid #ED502E; margin-bottom: -30px;">
+                        <br>
+                        <p class="text-center">Premium</p>
+                        <h2 class="text-center">$ 5</h2>
+                        <h3 class="text-center">Per Month</h3><br>
+                        <ul class="text-center">
+                            <li><i class="fa fa-check">&nbsp;&nbsp;</i>now defaul premium</li>
+                            <li><i class="fa fa-check">&nbsp;&nbsp;</i>now defaul premium</li>
+                            <li><i class="fa fa-check">&nbsp;&nbsp;</i>now defaul premium</li>
+                            <li><i class="fa fa-check">&nbsp;&nbsp;</i><del>now defaul premium</del></li>
+                            <li><i class="fa fa-check">&nbsp;&nbsp;</i><del>now defaul premium</del></li>
+                        </ul><br>
+                        <button class="btn center-btn">Get Started</button><br>
+                    </div>
+                    <div class="col-md-4 mb-3 pricing-box mt-5 p-4"><br>
+                        <p class="text-center">Extra</p>
+                        <h2 class="text-center">$ 49</h2>
+                        <h3 class="text-center">One Year</h3><br>
+                        <ul class="text-center">
+                            <li><i class="fa fa-check">&nbsp;&nbsp;</i>now defaul premium</li>
+                            <li><i class="fa fa-check">&nbsp;&nbsp;</i>now defaul premium</li>
+                            <li><i class="fa fa-check">&nbsp;&nbsp;</i>now defaul premium</li>
+                            <li><i class="fa fa-check">&nbsp;&nbsp;</i><del>now defaul premium</del></li>
+                            <li><i class="fa fa-check">&nbsp;&nbsp;</i><del>now defaul premium</del></li>
+                        </ul><br>
+                        <button class="btn">Get Started</button><br>
+                    </div>
+                </div>
+            </div>
+         </section><br>
+        <!-- end pricing section coding -->
+        <!-- start faq section coding -->
+         <section class="faq-section mt-3 mb-5">
+            <div class="container">
+                <h6>F.A.Q.</h6><br>
+                <h1>Frequently Asked Questions</h1>
+                <div class="row mt-5">
+                    <div class="col-md-6">
+                        <h5><i class="fa fa-question"></i>Non consectetur a erat nam at lectus urna duis?</h5>
+                    </div>
+                    <div class="col-md-6">
+                        <p>and we work with libraries like React JS,bootstrap and TailwinCSS. we always eager to learn new tools and frameworks and enjoy contributing valuable knowledge to the web development</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="row mt-5">
+                    <div class="col-md-6">
+                        <h5><i class="fa fa-question"></i>Non consectetur a erat nam at lectus urna duis?</h5>
+                    </div>
+                    <div class="col-md-6">
+                        <p>and we work with libraries like React JS,bootstrap and TailwinCSS. we always eager to learn new tools and frameworks and enjoy contributing valuable knowledge to the web development</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="row mt-5">
+                    <div class="col-md-6">
+                        <h5><i class="fa fa-question"></i>Non consectetur a erat nam at lectus urna duis?</h5>
+                    </div>
+                    <div class="col-md-6">
+                        <p>and we work with libraries like React JS,bootstrap and TailwinCSS. we always eager to learn new tools and frameworks and enjoy contributing valuable knowledge to the web development</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="row mt-5">
+                    <div class="col-md-6">
+                        <h5><i class="fa fa-question"></i>Non consectetur a erat nam at lectus urna duis?</h5>
+                    </div>
+                    <div class="col-md-6">
+                        <p>and we work with libraries like React JS,bootstrap and TailwinCSS. we always eager to learn new tools and frameworks and enjoy contributing valuable knowledge to the web development</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="row mt-5">
+                    <div class="col-md-6">
+                        <h5><i class="fa fa-question"></i>Non consectetur a erat nam at lectus urna duis?</h5>
+                    </div>
+                    <div class="col-md-6">
+                        <p>and we work with libraries like React JS,bootstrap and TailwinCSS. we always eager to learn new tools and frameworks and enjoy contributing valuable knowledge to the web development</p>
+                    </div>
+                </div>
+                <hr>
+            </div>
+         </section>
+        <!-- end faq section coding -->
+        <!-- start contact section coding -->
+         <section class="contact-section mt-5 mb-5">
+            <div class="container">
+                <h6>Contact</h6><br>
+                <h1>Contact Us</h1>
+                <div class="row mt-5">
+                    <div class="col-md-6 mb-3">
+                        <div class="text-center contact-box p-4">
+                            <i class="fa fa-location"></i><br>
+                            <h5>Our Address</h5>
+                            <small>ch. road mangli nichi ludhiana</small>
+                        </div>
+                        <div class="row mt-3">
+                            <div class="col-md-6 mb-3">
+                                 <div class="text-center contact-box p-4">
+                            <i class="fa-solid fa-envelope"></i><br>
+                            <h5>Email</h5>
+                            <small>godwindigilines67@gmail.com</small>
+                        </div>
+                            </div>
+                            <div class="col-md-6 mb-3"> <div class="text-center contact-box p-4">
+                            <i class="fa-solid fa-phone-volume"></i><br>
+                            <h5>Phone No.</h5>
+                            <small>+91 9303067905</small>
+                        </div></div>
+                        </div>
+                    </div>
+                    <div class="col-md-6 mb-3 contact-box p-4">
+                        <div class="row mb-3">
+                            <div class="col-md-6 mb-3">
+                                <input type="text" placeholder="Enter Your Name" class="form-control">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <input type="text" placeholder="Enter Your Email" class="form-control">
+                            </div>
+                        </div>
+                        <input type="text" class="form-control mb-3" placeholder="Subject">
+                        <textarea name="" class="form-control" id="" cols="30" rows="6"></textarea>
+                        <div class="row">
+                            <div class="col-md-12 d-flex justify-content-center align-items-center"><button class="btn mt-3">Send Message</button></div>
+                        </div>
+                    </div>
+                </div>
+            </div><br>
+         </section>
+        <!-- end contact section coding -->
+        <!-- start footer section coding -->
+         <section class="footer-section"><br><br>
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4 p-4 footer-box d-flex text-center text-white justify-content-center align-items-center flex-column">
+                        <h3>Godwin</h3>
+                        <p>Qui repuidande eum dolemt alise ea. qui suscipit venia excepturl quod.</p><br>
+                        <small> A108 Adam Street <br>NY 535022, USA</small><br><br>
+                        <p> <strong>Phone:</strong> +91 9308753247</p>
+                        <p><strong>Email:</strong> godwin67@gmail.com</p>
+                        <div>
+                            <i class="fa-brands fa-instagram"><a href="#"></a></i>
+                            <i class="fa-brands fa-facebook-f"><a href="#"></a></i>
+                            <i class="fa-brands fa-twitter"><a href="#"></a></i>
+                            <i class="fa-brands fa-whatsapp"><a href="#"></a></i>
+                            <i class="fa-brands fa-linkedin-in"><a href="#"></a></i>
+                            <i class="fa-brands fa-telegram"><a href="#"></a></i>
+                        </div><br><br>
+                    </div>
+                    <div class="col-md-2 footer-list-box p-4 text-white">
+                        <h5 class="mx-3">Useful Links</h5>
+                        <ul>
+                            <li><i class="fa fa-angle-right">&nbsp;</i>Home</li>
+                            <li><i class="fa fa-angle-right">&nbsp;</i>About Us</li>
+                            <li><i class="fa fa-angle-right">&nbsp;</i>Services</li>
+                            <li><i class="fa fa-angle-right">&nbsp;</i>Terms of Service</li>
+                            <li><i class="fa fa-angle-right">&nbsp;</i>Privacy Policy</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-2 footer-list-box p-4 text-white">
+                        <h5 class="mx-3">Useful Links</h5>
+                        <ul>
+                            <li><i class="fa fa-angle-right">&nbsp;</i>Home</li>
+                            <li><i class="fa fa-angle-right">&nbsp;</i>About Us</li>
+                            <li><i class="fa fa-angle-right">&nbsp;</i>Services</li>
+                            <li><i class="fa fa-angle-right">&nbsp;</i>Terms of Service</li>
+                            <li><i class="fa fa-angle-right">&nbsp;</i>Privacy Policy</li>
+                        </ul>
+                    </div>
+                    <div class="col-md-4 mt-4 text-white">
+                        <h5>Our Newsletter</h5>
+                        <p>Tamen quem nulla quaellgam aute sint culpa legam noster magna</p>
+                        <div class="input-group">
+                            <input type="text" class="form-control">
+                            <button class="btn mx-3">Suscribe</button>
+                        </div>
+                    </div>
+                </div> <hr>
+                <div class="row">
+                    <div class="col-md-12 text-center text-white">
+                        <p>@ Copyright Godwin All Rights Reserved</p>
+                        <p>Designed By : <span style="color: #ec866f;">Godwin Digilines</span></p>
+                    </div>
+                </div>
+            </div><br><br>
+         </section>
+        <!-- end footer section coding -->
+         <script>
+            $(document).ready(function(){
+                $(".about-section").waypoint(function(direction){
+                   $(".about-section").addClass("animate__animated animate__fadeInDown") 
+                },{
+                    offset : "10%"
+                });
+            });
+            $(document).ready(function(){
+                $(".feature-section").waypoint(function(direction){
+                   $(".feature-section").addClass("animate__animated animate__fadeInUp") 
+                },{
+                    offset : "10%"
+                });
+            });
+            $(document).ready(function(){
+                $(".service-section").waypoint(function(direction){
+                   $(".service-section").addClass("animate__animated animate__fadeInLeft") 
+                },{
+                    offset : "10%"
+                });
+            });
+         </script>
+</body>
+</html>
